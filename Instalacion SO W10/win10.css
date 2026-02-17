@@ -1,0 +1,59 @@
+/* Estilos generales del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+    background-color: #f4f4f9;
+}
+
+/* Título principal */
+h1 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+/* Cuadro de aviso importante */
+.important {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+/* Estilos para cada paso de la guía */
+.step {
+    background-color: #fff;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.step h2 {
+    color: #2980b9;
+    margin-top: 0;
+}
+
+/* Estilos para listas y código */
+ul {
+    padding-left: 20px;
+}
+
+code {
+    background-color: #eee;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Resaltado de texto importante dentro de los pasos */
+strong {
+    color: #e74c3c;
+}
+
